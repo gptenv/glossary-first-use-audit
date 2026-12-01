@@ -1,0 +1,40 @@
+{
+  "request": {
+    "glossary": [
+      {
+        "acronym": "API",
+        "expansion": "Application Programming Interface"
+      },
+      {
+        "acronym": "GIS",
+        "expansion": "Geographic Information System"
+      }
+    ],
+    "sections": [
+      {
+        "id": "intro",
+        "text": "An API responds."
+      },
+      {
+        "id": "detail",
+        "text": "An application programming interface (API) can serve a GIS."
+      }
+    ]
+  },
+  "result": {
+    "terms": [
+      {
+        "acronym": "API",
+        "first_use": "intro",
+        "first_definition": "detail",
+        "issue": "used_before_definition"
+      },
+      {
+        "acronym": "GIS",
+        "first_use": "detail",
+        "first_definition": null,
+        "issue": "missing_definition"
+      }
+    ]
+  }
+}
